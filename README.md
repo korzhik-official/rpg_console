@@ -39,3 +39,7 @@ The project is mainly focused on practicing C++ programming, data structures, me
 ---
 
 **Built with C++ ⚔️**
+
+CheiCode
+Created by Korzhik
+© 2026 CheiCode
